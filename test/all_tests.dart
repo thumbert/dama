@@ -32,6 +32,7 @@ import 'stat/descriptive/ecdf_test.dart' as ecdf;
 import 'stat/descriptive/quantile_test.dart' as quantile;
 import 'stat/descriptive/moving_statistic_test.dart' as moving_stat;
 import 'stat/descriptive/summary_test.dart' as summary;
+import 'stat/meboot_test.dart' as meboot;
 import 'stat/regression/linear_model_test.dart' as lm;
 import 'stat/regression/linear_model_summary_test.dart' as lm_summary;
 import 'special/erf_test.dart' as erf;
@@ -71,6 +72,7 @@ void main() {
   // statistics
   autocorrelation.tests();
   ecdf.main();
+  meboot.main();
   moving_stat.tests();
   quantile.main();
   summary.main();

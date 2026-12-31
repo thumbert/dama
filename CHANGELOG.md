@@ -3,6 +3,9 @@
 ## To do:
 - 
 
+## 2026-12-29
+- Add MeBoot for maximum entropy bootstrap samples of a time series.
+
 ## 2026-10-10
 - Add a mean absolute deviation function. 
 
